@@ -1,0 +1,18 @@
+# Core numerical computing
+numpy>=1.26
+pandas>=2.2
+
+# Visualization
+matplotlib>=3.9
+seaborn>=0.13
+
+# Machine learning
+scikit-learn>=1.5
+
+# Utilities
+joblib>=1.4
+tqdm>=4.66
+
+# Optional (but recommended for notebooks / debugging)
+jupyter>=1.1
+ipykernel>=6.29

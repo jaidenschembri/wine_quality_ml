@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+.env
+.claude
+wine_quality.html
+
+# Temporary cache directories
+.matplotlib_cache/
+.joblib_temp/
+
+# Documentation (only README.md should be tracked)
+*.md
+!README.md
+
+# Data and reports
+data/processed/
+reports/metrics/
